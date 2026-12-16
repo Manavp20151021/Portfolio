@@ -1,0 +1,34 @@
+<!-- Add inside <div class="space-y-10">, before the existing Project 1 article. -->
+<article id="building-energy-control" class="bg-white border border-slate-200 rounded-2xl p-8 shadow-sm hover:shadow-md transition">
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+    <div class="lg:col-span-7">
+      <div class="flex flex-wrap gap-2 mb-3">
+        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-blue-50 text-blue-700 border border-blue-200">Building Energy &amp; HVAC Controls</span>
+        <span class="px-2.5 py-1 text-xs font-medium rounded-md bg-slate-100 text-slate-700">Fall 2026</span>
+      </div>
+      <h2 class="text-2xl font-bold text-slate-900 mb-3">Building Energy Optimization with Heat Pumps &amp; Battery Storage</h2>
+      <p class="text-slate-600 text-sm leading-relaxed mb-4">
+        Developed and evaluated Python-based controllers in CityLearn to coordinate battery storage and heat-pump cooling across 25 simulated Texas homes. Compared scheduled control, battery-only optimization, demand forecasts, and joint model predictive control (MPC). In the seven-day evaluation, joint cost MPC reduced electricity charges by 15.7% and heat-pump electricity use by 12.6% compared with battery-only cost MPC.
+      </p>
+      <p class="text-slate-600 text-sm leading-relaxed mb-6">
+        Evaluated indoor comfort, forecast errors, battery throughput, and high-state-of-charge exposure. A separate Vermont study adapted peer-market bids using trade feedback while reusing the course agent's physical dispatch. The work identifies both measured improvements and remaining model limitations.
+      </p>
+      <div class="grid grid-cols-3 gap-4 py-3 border-y border-slate-100 mb-4 bg-slate-50/50 rounded-lg px-4">
+        <div><div class="text-xs text-slate-500 uppercase font-semibold">Simulated Homes</div><div class="text-base font-bold text-slate-900">25</div></div>
+        <div><div class="text-xs text-slate-500 uppercase font-semibold">Lower Cost</div><div class="text-base font-bold text-blue-600">15.7%</div></div>
+        <div><div class="text-xs text-slate-500 uppercase font-semibold">Less HP Electricity</div><div class="text-base font-bold text-blue-600">12.6%</div></div>
+      </div>
+      <p class="text-xs text-slate-500 leading-relaxed mb-5">
+        Results: July 1-7 Texas simulation, joint cost MPC versus battery-only cost MPC. Comfort exceedance fell from 1.83% to 0.52% of building-hours; a severe local overheating event remained. Part of the energy saving came from warmer operation within the allowed comfort band.
+      </p>
+      <a href="der-project-report.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-1.5 text-xs font-semibold text-blue-700 bg-blue-50 border border-blue-200 rounded-lg hover:bg-blue-100 transition mb-4">Read Project Report (PDF)</a>
+      <div class="text-xs text-slate-500"><span class="font-medium text-slate-700">Key Skills:</span> Python &middot; CityLearn &middot; CVXPY &middot; MPC &middot; Thermal Modeling &middot; Load Forecasting &middot; Battery Optimization</div>
+    </div>
+    <figure class="lg:col-span-5 bg-slate-50 border border-slate-200 rounded-xl p-3">
+      <a href="der-energy-control.png" target="_blank" rel="noopener noreferrer" aria-label="Open measured building-energy results at full size">
+        <img src="der-energy-control.png" alt="Seven-day simulation: joint cooling and battery MPC reduced cost from $349.76 to $294.90 and heat-pump electricity from 4384.93 to 3831.62 kWh versus battery-only MPC." class="w-full h-auto object-contain rounded-lg" loading="lazy" />
+      </a>
+      <figcaption class="text-center text-xs text-slate-500 mt-3">Measured simulation results. Click to enlarge.</figcaption>
+    </figure>
+  </div>
+</article>
